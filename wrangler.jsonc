@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "savage-cli-pages",
+  "compatibility_date": "2026-07-01",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "savage-cli"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
